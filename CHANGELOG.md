@@ -1,3 +1,10 @@
+## 1.1.4 (2026-11-24)
+
+### Dependency updates
+
+- update dependency maven to v3.10.2 (#15) ([1434b](https://github.com/tomasbjerre/assertj-snapshot/commit/1434bc9a0ade0cd) renovate[bot])  
+- update dependency maven to v3.10.1 (#14) ([f07aa](https://github.com/tomasbjerre/assertj-snapshot/commit/f07aa4087a22580) renovate[bot])  
+- update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0 (#13) ([d7c45](https://github.com/tomasbjerre/assertj-snapshot/commit/d7c45545e772da8) renovate[bot])  
 ## 1.1.3 (2026-11-02)
 
 ### Bug Fixes
