@@ -1,3 +1,9 @@
+## 1.1.5 (2026-12-13)
+
+### Dependency updates
+
+- update dependency maven to v3.10.3 (#17) ([a9488](https://github.com/tomasbjerre/assertj-snapshot/commit/a948831bdd7447b) renovate[bot])  
+- update dependency se.bjurr.maven:bjurr-maven-parent to v1.4.0 (#16) ([4e4ae](https://github.com/tomasbjerre/assertj-snapshot/commit/4e4aef61ad6bfa3) renovate[bot])  
 ## 1.1.4 (2026-11-24)
 
 ### Dependency updates
